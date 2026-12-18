@@ -1,0 +1,17 @@
+{
+  "name": "ctr-breach-notice-debt-demand",
+  "displayName": "Soạn Thông báo vi phạm và Công văn thu hồi công nợ quá hạn 3 cấp độ",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-breach-notice-debt-demand",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn Thông báo vi phạm và Công văn thu hồi công nợ quá hạn 3 cấp độ - Bộ 3 văn bản Thông báo vi phạm nghĩa vụ và Công văn thu hồi công nợ quá hạn theo 3 cấp | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-breach-notice-debt-demand cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-breach-notice-debt-demand"
+  ]
+}
